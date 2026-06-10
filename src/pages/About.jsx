@@ -10,16 +10,17 @@ export default function About() {
   ];
 
   const values = [
-    { icon: <Award className="w-6 h-6 text-orange-500" />, title: 'Quality First', desc: 'We never compromise on the quality of our food. The love we put into every dish speaks for itself.' },
-    { icon: <Heart className="w-6 h-6 text-orange-500" />, title: 'Made with Love', desc: 'Every meal is prepared with full attention to detail, just like home cooking.' },
-    { icon: <Users className="w-6 h-6 text-orange-500" />, title: 'Customer Focus', desc: 'Your satisfaction is our priority. We care, we listen, and we deliver excellence.' },
-    { icon: <TrendingUp className="w-6 h-6 text-orange-500" />, title: 'Innovation', desc: 'We continuously evolve our menu to surpass your expectations.' },
+    { icon: <Award className="w-6 h-6 text-sky-500" />, title: 'Quality First', desc: 'We never compromise on the quality of our food. The love we put into every dish speaks for itself.' },
+    { icon: <Heart className="w-6 h-6 text-sky-500" />, title: 'Made with Love', desc: 'Every meal is prepared with full attention to detail, just like home cooking.' },
+    { icon: <Users className="w-6 h-6 text-sky-500" />, title: 'Customer Focus', desc: 'Your satisfaction is our priority. We care, we listen, and we deliver excellence.' },
+    { icon: <TrendingUp className="w-6 h-6 text-sky-500" />, title: 'Innovation', desc: 'We continuously evolve our menu to surpass your expectations.' },
   ];
 
   return (
-    <div className="min-h-screen bg-sky-50 pt-16 page-enter">
+    <div className="min-h-screen bg-white pt-16 page-enter">
+
       {/* Hero */}
-      <div className="hero-gradient py-16">
+      <div className="bg-gradient-to-br from-sky-500 to-sky-700 py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl font-extrabold text-white mb-3" style={{fontFamily:'Poppins,sans-serif'}}>
             About Adrita's Food Paradise
@@ -46,19 +47,19 @@ export default function About() {
             </p>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            <div className="bg-white rounded-2xl p-6 border border-sky-100 shadow-sm text-center">
+            <div className="bg-sky-50 rounded-2xl p-6 border border-sky-100 shadow-sm text-center">
               <div className="text-4xl mb-3">👨‍🍳</div>
               <h3 className="font-semibold text-gray-800 text-sm">Expert Chefs</h3>
             </div>
-            <div className="bg-orange-50 rounded-2xl p-6 border border-orange-100 shadow-sm text-center">
+            <div className="bg-white rounded-2xl p-6 border border-sky-200 shadow-sm text-center">
               <div className="text-4xl mb-3">🌿</div>
               <h3 className="font-semibold text-gray-800 text-sm">Fresh Ingredients</h3>
             </div>
-            <div className="bg-sky-50 rounded-2xl p-6 border border-sky-100 shadow-sm text-center">
+            <div className="bg-white rounded-2xl p-6 border border-sky-200 shadow-sm text-center">
               <div className="text-4xl mb-3">❤️</div>
               <h3 className="font-semibold text-gray-800 text-sm">Made with Love</h3>
             </div>
-            <div className="bg-white rounded-2xl p-6 border border-sky-100 shadow-sm text-center">
+            <div className="bg-sky-50 rounded-2xl p-6 border border-sky-100 shadow-sm text-center">
               <div className="text-4xl mb-3">🚀</div>
               <h3 className="font-semibold text-gray-800 text-sm">Fast Delivery</h3>
             </div>
@@ -67,15 +68,15 @@ export default function About() {
       </div>
 
       {/* Our Values */}
-      <div className="bg-white py-14">
+      <div className="bg-sky-50 py-14">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
-            <h2 className="section-title">Our Values</h2>
+            <h2 className="text-3xl font-bold text-gray-800 mb-2" style={{fontFamily:'Poppins,sans-serif'}}>Our Values</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {values.map((v, i) => (
-              <div key={i} className="text-center p-6 rounded-xl border border-sky-100 hover:shadow-sm transition-shadow">
-                <div className="w-14 h-14 bg-orange-50 rounded-xl flex items-center justify-center mx-auto mb-4">
+              <div key={i} className="text-center p-6 rounded-xl bg-white border border-sky-100 hover:shadow-md transition-shadow">
+                <div className="w-14 h-14 bg-sky-100 rounded-xl flex items-center justify-center mx-auto mb-4">
                   {v.icon}
                 </div>
                 <h3 className="font-semibold text-gray-800 mb-2">{v.title}</h3>
@@ -87,12 +88,12 @@ export default function About() {
       </div>
 
       {/* Stats */}
-      <div className="bg-sky-50 py-14">
+      <div className="bg-white py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {stats.map((s, i) => (
-              <div key={i} className="text-center">
-                <div className="text-4xl font-extrabold text-orange-500 mb-1" style={{fontFamily:'Poppins,sans-serif'}}>
+              <div key={i} className="text-center bg-sky-50 rounded-2xl p-6 border border-sky-100">
+                <div className="text-4xl font-extrabold text-sky-500 mb-1" style={{fontFamily:'Poppins,sans-serif'}}>
                   {s.value}
                 </div>
                 <div className="text-sm text-gray-500">{s.label}</div>
@@ -103,7 +104,7 @@ export default function About() {
       </div>
 
       {/* Mission */}
-      <div className="promo-gradient py-14">
+      <div className="bg-gradient-to-br from-sky-500 to-sky-700 py-14">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
             <Target className="w-7 h-7 text-white" />
@@ -118,7 +119,7 @@ export default function About() {
       {/* Project Info */}
       <div className="bg-white py-12">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-sky-50 rounded-2xl border border-sky-100 p-6">
+          <div className="bg-sky-50 rounded-2xl border border-sky-200 p-6">
             <h2 className="font-bold text-gray-800 mb-4 text-center">Project Information</h2>
             <div className="grid sm:grid-cols-2 gap-4 text-sm">
               <div>
@@ -141,6 +142,7 @@ export default function About() {
           </div>
         </div>
       </div>
+
     </div>
   );
 }
